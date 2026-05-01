@@ -1,0 +1,23 @@
+Apply these changes to story_engine.py:
+
+1. Replace the interrupt_engine import block with:
+from interrupt_engine import (
+    ensure_interrupt_state,
+    advance_scene_clock,
+    generate_interrupts_v2,
+    resolve_interrupts,
+)
+
+2. In process_player_input(), replace:
+    maybe_generate_environmental_interrupt(world_state)
+    interrupt_dialogue = resolve_interrupts(world_state)
+
+with:
+    generate_interrupts_v2(world_state)
+    interrupt_dialogue = resolve_interrupts(world_state)
+
+This upgrades the interrupt system to include:
+- incoming hails
+- Starfleet orders
+- enemy contact with red alert auto-trigger
+- crew disagreements

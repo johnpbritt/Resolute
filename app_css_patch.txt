@@ -1,0 +1,13 @@
+In app.py, update the text area CSS block to this so typed text is dark and readable:
+
+[data-testid="stTextArea"] textarea {
+    background: rgba(255,255,255,0.12) !important;
+    color: #0a1018 !important;
+    border-radius: 14px !important;
+    font-weight: 700 !important;
+    caret-color: #0a1018 !important;
+}
+
+[data-testid="stTextArea"] textarea::placeholder {
+    color: #4f5a69 !important;
+}

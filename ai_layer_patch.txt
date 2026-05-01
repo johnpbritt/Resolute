@@ -1,0 +1,14 @@
+Recommended prompt changes for ai_layer.py
+
+Add these rules to your system prompt:
+- Orders from above should normally come through Admiral T'Lan or Starfleet Command in first person when appropriate.
+- Missions are fluid and should not be framed as fixed linear stages.
+- Between missions, the crew may enter downtime, exploration, refit, diplomacy, shore leave, or creative world-building scenes.
+- Persistent ship improvements, prior consequences, and downtime events should influence future missions.
+- When a mission ends, future scenes should remember the result and reflect ongoing consequences.
+
+Also consider adding to build_user_prompt():
+- missions (last 3)
+- downtime (last 3)
+- persistent_changes
+- consequences
